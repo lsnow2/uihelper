@@ -40,6 +40,7 @@ data class MiuixConfig(
 data class FluentConfig(
     val accentColor: Color = Color.Unspecified,
     val useAcrylicPopup: Boolean = true,
+    val useCoolNavigationMica: Boolean = false,
 )
 
 /** Controls UIHelper feedback and Compose locals; upstream-owned effects may have their own policy. */
